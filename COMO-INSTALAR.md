@@ -16,11 +16,11 @@ Para todos os projetos, clone (ou copie) a pasta para a pasta de skills do
 usuário, com o nome `senku`:
 
 ```bash
-git clone https://github.com/tiagocardosobezerra/senku.git ~/.claude/skills/senku
+git clone https://github.com/8323rr4/senku.git ~/.claude/skills/senku
 ```
 
 ```powershell
-git clone https://github.com/tiagocardosobezerra/senku.git $HOME\.claude\skills\senku
+git clone https://github.com/8323rr4/senku.git $HOME\.claude\skills\senku
 ```
 
 Só para um projeto, use `.claude/skills/senku` dentro dele. Para atualizar,

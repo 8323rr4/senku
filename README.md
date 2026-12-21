@@ -1,8 +1,8 @@
-<a href="https://tiagocardosobezerra.github.io/senku/?utm_source=github&utm_medium=readme&utm_campaign=senku-v2"><img width="100%" alt="Senku: não desenha no chute. Prova. Num quadro-negro, fichas luminosas percorrem o fluxograma em raias do exemplo de compras; anotação em giz: aqui ninguém chuta o Não. Fórmula: relato mais perguntas mais fichas mais 4.000 casos igual a processo provado." src="assets/readme/hero.svg" /></a>
+<a href="https://8323rr4.github.io/senku/?utm_source=github&utm_medium=readme&utm_campaign=senku-v2"><img width="100%" alt="Senku: não desenha no chute. Prova. Num quadro-negro, fichas luminosas percorrem o fluxograma em raias do exemplo de compras; anotação em giz: aqui ninguém chuta o Não. Fórmula: relato mais perguntas mais fichas mais 4.000 casos igual a processo provado." src="assets/readme/hero.svg" /></a>
 
 <p align="center">
-  <a href="https://tiagocardosobezerra.github.io/senku/?utm_source=github&utm_medium=readme&utm_campaign=senku-v2"><strong>Site do projeto</strong></a> ·
-  <a href="https://tiagocardosobezerra.github.io/senku/?utm_source=github&utm_medium=readme&utm_campaign=senku-v2#experimento"><strong>Ver a prova de fichas</strong></a> ·
+  <a href="https://8323rr4.github.io/senku/?utm_source=github&utm_medium=readme&utm_campaign=senku-v2"><strong>Site do projeto</strong></a> ·
+  <a href="https://8323rr4.github.io/senku/?utm_source=github&utm_medium=readme&utm_campaign=senku-v2#experimento"><strong>Ver a prova de fichas</strong></a> ·
   <a href="#comece-em-3-passos"><strong>Instalar</strong></a> ·
   <a href="#resultados"><strong>Resultados</strong></a>
 </p>
@@ -17,7 +17,7 @@
   <img alt="BPMN 2.0" src="https://img.shields.io/badge/BPMN-2.0-0B1220?style=flat-square" />
   <img alt="Python 3.8+" src="https://img.shields.io/badge/python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img alt="Sem dependências" src="https://img.shields.io/badge/depend%C3%AAncias-nenhuma-2ea44f?style=flat-square" />
-  <a href="https://github.com/tiagocardosobezerra/senku/actions/workflows/testes.yml"><img alt="Testes" src="https://github.com/tiagocardosobezerra/senku/actions/workflows/testes.yml/badge.svg" /></a>
+  <a href="https://github.com/8323rr4/senku/actions/workflows/testes.yml"><img alt="Testes" src="https://github.com/8323rr4/senku/actions/workflows/testes.yml/badge.svg" /></a>
   <img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-blue?style=flat-square" />
 </p>
 
@@ -69,7 +69,7 @@ Antes do desenho, o Senku solta **fichas** (tokens, como o BPMN define a execuç
   [a1b] "Corrigir requisição" não segue para lugar nenhum: depois dela, o que acontece? (ou ligue a um fim)  (M&S)
 ```
 
-<p align="center"><sub><a href="https://tiagocardosobezerra.github.io/senku/?utm_source=github&utm_medium=readme&utm_campaign=senku-v2#experimento"><strong>Veja as fichas andando no fluxograma real</strong></a> e quebre o fluxo você mesmo, no site do projeto.</sub></p>
+<p align="center"><sub><a href="https://8323rr4.github.io/senku/?utm_source=github&utm_medium=readme&utm_campaign=senku-v2#experimento"><strong>Veja as fichas andando no fluxograma real</strong></a> e quebre o fluxo você mesmo, no site do projeto.</sub></p>
 
 ## Veja o que ele entrega
 
@@ -108,7 +108,7 @@ O documento inteiro: [Markdown](exemplos/compras/saida/sup-01-compra-de-materiai
 
 Com os tempos e percentuais da entrevista, o `analisar` simula 4.000 casos, com retrabalho e paralelo, e mostra o que a média esconde. No exemplo de compras, o prazo combinado é de 10 dias úteis, mas nenhum caso simulado termina dentro dele:
 
-<a href="https://tiagocardosobezerra.github.io/senku/?utm_source=github&utm_medium=readme&utm_campaign=senku-v2#medicao"><img width="100%" alt="Histograma de 4.000 casos simulados do exemplo de compras. 78% terminam em 14 dias úteis, 12% em 17, 6% em 18 e o resto entre 20 e 27. Metade termina em até 14,1 dias úteis, 80% em até 17,2 e 90% em até 18,4. O prazo combinado é de 10 dias úteis e nenhum caso fica dentro dele." src="assets/readme/simulacao.svg" /></a>
+<a href="https://8323rr4.github.io/senku/?utm_source=github&utm_medium=readme&utm_campaign=senku-v2#medicao"><img width="100%" alt="Histograma de 4.000 casos simulados do exemplo de compras. 78% terminam em 14 dias úteis, 12% em 17, 6% em 18 e o resto entre 20 e 27. Metade termina em até 14,1 dias úteis, 80% em até 17,2 e 90% em até 18,4. O prazo combinado é de 10 dias úteis e nenhum caso fica dentro dele." src="assets/readme/simulacao.svg" /></a>
 
 ## Resultados
 
@@ -133,11 +133,11 @@ Você precisa de Python 3.8+ (só a biblioteca padrão, nada para instalar). Os 
 Para todos os projetos:
 
 ```bash
-git clone https://github.com/tiagocardosobezerra/senku.git ~/.claude/skills/senku
+git clone https://github.com/8323rr4/senku.git ~/.claude/skills/senku
 ```
 
 ```powershell
-git clone https://github.com/tiagocardosobezerra/senku.git $HOME\.claude\skills\senku
+git clone https://github.com/8323rr4/senku.git $HOME\.claude\skills\senku
 ```
 
 Só para o projeto atual, troque o destino por `.claude/skills/senku`.
@@ -199,7 +199,7 @@ Numa pasta `saida/` ao lado da carta, com o código e o nome do processo no nome
 
 ### Memory Card: seus processos salvos
 
-Processo aprovado não precisa se perder numa pasta. O Memory Card salva cada um num repositório **seu** no GitHub (privado por padrão), o mesmo cartão do [Vegapunk](https://github.com/tiagocardosobezerra/vegapunk): os relatórios dele em `saves/vegapunk/`, os processos do Senku em `saves/senku/<área>/<macroprocesso>/<processo>/`.
+Processo aprovado não precisa se perder numa pasta. O Memory Card salva cada um num repositório **seu** no GitHub (privado por padrão), o mesmo cartão do [Vegapunk](https://github.com/8323rr4/vegapunk): os relatórios dele em `saves/vegapunk/`, os processos do Senku em `saves/senku/<área>/<macroprocesso>/<processo>/`.
 
 ```bash
 gh auth login                                                  # uma vez
@@ -267,7 +267,7 @@ senku/
 
 ## Créditos
 
-**Criador:** Tiago Cardoso Bezerra | [tiagocardosobezerra](https://github.com/tiagocardosobezerra)
+**Criador:** Tiago Cardoso Bezerra | [8323rr4](https://github.com/8323rr4)
 
 Batizado em homenagem a Senku, o cientista de Dr. Stone que reconstrói a civilização do zero com método: observa, registra, testa e só então afirma. Aqui, a observação é a entrevista, o registro é a carta, o teste é a prova de fichas e a simulação, e a afirmação é o mapa aprovado. Projeto independente, sem ligação com a obra ou seus autores.
 
