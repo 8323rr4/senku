@@ -1,0 +1,24 @@
+# Senku
+
+> Skill de código aberto do Claude Code que mapeia processos de negócio. A pessoa conta como o trabalho anda e recebe o fluxograma BPMN 2.0 e o mapeamento completo, prontos para o dono do processo aprovar.
+
+O Senku conduz a entrevista, registra tudo na carta do processo e testa o fluxo antes de desenhar. Foi criado pelo Bezerra (8323rr4).
+
+- Não inventa o processo: o que ninguém respondeu vira lacuna, e o documento sai como rascunho.
+- Prova do fluxo: fichas percorrem todos os caminhos e acham decisão sem saída, paralelo que não se junta e laço sem fim.
+- Simulação: 4.000 casos por análise medem tempo, carga e retrabalho, com os tempos informados na entrevista.
+- Modeladores: abre e importa BPMN de Bizagi, bpmn.io, Camunda, ARIS e Signavio.
+- Aceite: registra quem aprovou e quando, e avisa se algo mudou depois.
+- Requisitos: Claude Code e Python 3.8 ou mais novo, sem dependências.
+
+Limites: os tempos da entrevista são estimativas, não medição, e o mapa só vira oficial com o aceite do dono.
+
+## Links principais
+
+- [Página do projeto](https://8323rr4.github.io/senku/): apresentação completa
+- [Guia de instalação](https://github.com/8323rr4/senku/blob/main/COMO-INSTALAR.md): passo a passo
+- [Código no GitHub](https://github.com/8323rr4/senku): repositório, com licença MIT
+- [README](https://github.com/8323rr4/senku/blob/main/README.md): documentação em português
+- [README em inglês](https://github.com/8323rr4/senku/blob/main/README.en.md): documentação em inglês
+
+O nome é uma homenagem ao personagem de Dr. Stone. Projeto independente, sem ligação com a obra ou seus autores.
